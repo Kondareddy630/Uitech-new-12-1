@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<style>
+
+ input:required {
+    background: lightgreen;
+}
+
+input:focus {
+    background-color: lightyellow;
+    outline: none;
+}
+
+input:checked {
+    accent-color: green;
+}
+
+input:valid {
+background-color: red;
+}
+
+input:invalid{
+    background-color: gold;
+}
+
+button:disabled {
+    background-color: gray;
+    cursor: not-allowed;
+}
+
+
+/* 
+
+
+
+
+
+
+input:invalid {
+    border-color: red;
+} */
+</style>
+
+</head>
+<body>
+
+<form>
+    <div>
+        <input type="text" required placeholder="Enter name">
+    </div>
+
+    <div>
+        <input type="email" required placeholder="Enter email">
+    </div>
+
+    <div>
+        <input type="checkbox"> Accept Terms
+    </div>
+
+    <div>
+        <button >Submit</button>
+    </div>
+</form>
+
+
+
+</body>
+</html>
