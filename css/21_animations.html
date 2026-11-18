@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<style>
+
+#heading{
+    text-align: center;
+    font-family: cursive;
+    font-size: 50px;
+
+    animation:changeColor 1s infinite;
+}
+
+@keyframes changeColor{
+
+    from{color:red;font-size: 20px;text-shadow: 2px 2px 2px blue;}
+    to{color:blue;font-size: 50px;text-shadow: 4px 4px 4px green;}
+}
+
+img{
+    width: 200px;
+    height: 200px;
+    margin: 50px;
+    border-radius: 50%;
+    animation: rotate 1s infinite linear;
+}
+
+@keyframes rotate{
+
+    from{transform: rotate(0deg);}
+    to{transform: rotate(360deg);}
+}
+
+body{
+
+    animation: bgcolor 5s linear infinite;
+}
+
+@keyframes bgcolor{
+
+    0%{background-color: pink;}
+    20%{background-color: paleturquoise;}
+    40%{background-color: lime;}
+    60%{background-color: lightseagreen;}
+    80%{background-color: lemonchiffon;}
+    100%{background-color: lightgreen;}
+
+}
+   </style>
+
+</head>
+<body>
+
+<h1 id="heading">Java Full Stack</h1>
+
+<img src="../images/baby3.jpg">
+
+</body>
+</html>

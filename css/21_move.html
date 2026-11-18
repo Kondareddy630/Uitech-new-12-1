@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<style>
+    *{
+        margin: 0px;
+    }
+
+    body {
+    overflow-x: hidden;
+}
+
+div{
+    background:linear-gradient(45deg,blue,purple);
+    color:white;
+    padding: 10px;
+    
+    animation: bgcolor 5s ease infinite;
+}
+
+div p{
+    font-family: cursive;
+
+    animation: move linear infinite 5s alternate-reverse;
+}
+
+@keyframes move{
+
+    0%{transform: translateX(0%);}
+    100%{transform: translateX(100%)}
+}
+
+@keyframes bgcolor{
+
+    0%{background: linear-gradient(45deg,lime,green);}
+    20%{background: linear-gradient(45deg,blue,lightblue);}
+    40%{background: linear-gradient(45deg,pink,red);}
+    60%{background: linear-gradient(45deg,yellow,orange);}
+    80%{background: linear-gradient(45deg,cyan,purple);}
+    100%{background-color:linear-gradient(45deg,lime,rgb(89, 135, 179)) ;}
+}
+</style>
+
+</head>
+<body>
+
+<div>
+    <p>Hello students </p>
+</div>
+
+
+</body>
+</html>
