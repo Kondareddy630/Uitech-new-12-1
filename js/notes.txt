@@ -1,0 +1,148 @@
+Javascript 
+--------------- 
+1. JavaScript is a high-level, interpreted programming language.
+2. I was developed by Brenden eich. released in 1995 year. 
+   moca=>live script=>java script=>ecma script 
+
+3. It used to create dynamic and interactive web applications. 
+
+4. You want working js no need any special software. 
+Every Browser comes with js engine , that engine translate your js code mechine understandble.  
+   Chrome   → V8
+   Firefox     → SpiderMonkey
+   Safari      → JavaScriptCore
+   Edge       → V8
+
+5.Javascript used every where 
+
+	a)client side(browser) 
+	b)server side(node js) 
+	c)database side(mongo db) 
+
+6.Javascript extension is .js 
+
+7. Javascript current version is es16.
+
+we can use th js client side several ways 
+-----------------------------------------
+
+1.for form validations
+2.for add the content on the webpage dynamically 
+3.for add the functionality to the webpage
+4.perform actions on a webpage 
+5.add css styles dynamically 
+6.handle date & time
+7.feach the data from api.
+
+ How many ways can we write JavaScript in HTML?
+ ----------------------------------------------
+
+There are three ways:
+1. Inline JavaScript
+2. Internal JavaScript
+3. External JavaScript
+
+1. Inline JavaScript
+Writing JavaScript code directly inside an HTML element using an event attribute.
+
+2. Internal JavaScript
+Writing JavaScript code inside the HTML page using the <script> tag.
+
+3. External JavaScript
+Writing JavaScript code in a separate .js file and connecting it to HTML using the <script> tag.
+
+We can connect an external JavaScript file to an HTML page in two main places:
+1. Inside the <head> section.
+2. Before the closing </body> tag.
+
+1. Connecting JavaScript inside the <head>
+
+Use the defer attribute to ensure JavaScript executes after the HTML document has been parsed.
+<!DOCTYPE html>
+<html>
+<head>
+    <title>External JS</title>
+
+    <script src="script.js" defer></script>
+
+</head>
+<body>
+
+    <h1>Welcome to JavaScript</h1>
+
+</body>
+</html>
+
+
+Advantages:
+- HTML parsing is not blocked while the script downloads.
+- JavaScript executes after HTML parsing is completed.
+- DOM elements are available when JavaScript executes.
+
+
+2. Connecting JavaScript before closing </body>
+<!DOCTYPE html>
+<html>
+<head>
+    <title>External JS</title>
+</head>
+<body>
+
+    <h1>Welcome to JavaScript</h1>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
+
+Advantages:
+- HTML elements are parsed before JavaScript executes.
+- DOM elements are available to JavaScript.
+- No need to use defer in this situation.
+Comparison
+Location	defer required?	Recommendation
+Inside <head>	Yes, recommended	Good
+Before </body>	No	Good
+Inside <head> without defer	No	Can cause DOM access problems
+
+External JavaScript file (script.js)
+document.write("Hello JavaScript");
+
+
+
+Difference between defer and async in JavaScript
+Both defer and async are attributes used with the external JavaScript file (<script>).
+
+They control when JavaScript executes while the browser is parsing HTML.
+1. defer attribute
+Definition: The defer attribute downloads the external JavaScript file in parallel with HTML parsing and executes it only after HTML parsing is completed.
+
+Syntax:
+<script src="script.js" defer></script>
+
+
+How it works:
+1. Browser starts parsing HTML.
+2. JavaScript file downloads in the background.
+3. HTML parsing continues without interruption.
+4. After HTML parsing completes, JavaScript executes.
+5. Deferred scripts execute in the order in which they appear in HTML.
+Best for DOM-dependent scripts
+2. async attribute
+Definition: The async attribute downloads the external JavaScript file in parallel with HTML parsing and executes it immediately when the download is completed.
+
+Syntax:
+<script src="script.js" async></script>
+
+
+How it works:
+1. Browser starts parsing HTML.
+2. JavaScript file downloads in the background.
+3. Once JavaScript downloads, HTML parsing pauses.
+4. JavaScript executes immediately.
+5. HTML parsing resumes after JavaScript execution.
+
+
+
+
