@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+   
+</head>
+<body>
+    
+<script>
+
+// primitive datatypes
+
+
+//number: in js below any these number datatype
+
+let a=100; // int
+let b=85.96; //float
+let c=-500; // negative
+let d=2e3; //exponent
+let e=0b1010; // binary
+console.log(typeof a, typeof b, typeof c, typeof d, typeof d, typeof e);
+
+
+//string 
+
+let str1='hello students';
+let str2="hello students";
+let str3=`hello students`;
+console.log(typeof str1,typeof str2,typeof str3);
+
+// boolean
+
+let isMarried=true;
+let isManager=false;
+console.log( typeof isManager);
+console.log(typeof isMarried);
+
+// undefined
+
+let salary;
+console.log(salary);
+console.log( typeof salary);
+
+// null
+
+// let age=null;
+// console.log( typeof age);
+
+
+// let age=prompt("Enter Your age:");
+// console.log(age);
+
+
+// bigint
+
+console.log(Number.MAX_SAFE_INTEGER);
+
+let num=122323558966358848585257441144441n;
+console.log(num);
+console.log(typeof num);
+
+
+//symbol
+
+let id=Symbol();
+
+let product={
+    [id]:101,// hidden field
+    name:"samsung",
+    price:8500,
+    rating:4.5
+}
+console.log(product);
+console.log(Object.keys(product));
+
+
+</script>
+
+</body>
+</html>
