@@ -9,7 +9,12 @@
 
 // Strings
 
-let str1='Good moring';
+let str1='good moring';
+
+console.log(str1.toUpperCase());//
+console.log(str1);
+
+
 console.log(str1);
 console.log(str1[0]);
 console.log(str1[1]);
@@ -43,7 +48,82 @@ let username="Arun";
 (username.charAt(0)>='A' && username.charAt(0)<'Z')?console.log("Valid username"):console.log("Username should start with capital letter");
 
 
+//charCodeAt()
 
+console.log(username.charCodeAt(0));//65
+console.log(username.charCodeAt(1));//114
+
+
+let myname="hello";
+
+(myname.charCodeAt(0)>=65 && myname.charCodeAt(0)<=90)?console.log("Valid"):console.log("Invalid")
+
+//indexOf()
+
+let email="abcd@gmail.com";
+console.log(email.indexOf("@"));//4
+console.log(email.indexOf("a"));//0
+console.log(email.indexOf("z"));//-1
+(email.indexOf("@")==-1)?console.log("Invalid"):console.log("Valid");
+
+//includes()
+
+let course="java script";
+console.log(course);
+console.log(course.includes("java"));//true
+console.log(course.includes("hello"));//hello
+console.log(course.includes("scr"));//true
+
+
+//split()
+
+let technologies="html,css,js,react";
+console.log(technologies);
+console.log(technologies.split().join(""));
+
+//wap print the string in reverse without loops
+
+let msg="hello";
+console.log(msg.split("").reverse().join(""));
+
+//slice(),substr(),substring()(FAQ)
+
+let techname="Java script";
+console.log(techname);
+console.log(techname.slice(0,4));
+console.log(techname.slice(5,8));
+console.log(techname.slice(-6,-4));
+console.log(techname.slice(4));
+console.log(techname.slice(3,1));
+
+console.log(techname.substring(0,4));
+console.log(techname.substring(-6,-4));
+console.log(techname.substring(3,1));
+
+console.log(techname.substr(0,1));
+console.log(techname.substr(0,2));
+console.log(techname.substr(0,4));
+console.log(techname.substr(5,2));
+
+console.log(techname.substr(-5,2));
+
+//startWith()
+
+let coursename="java script";
+console.log(coursename);
+
+console.log(coursename.startsWith("java"));//true
+console.log(coursename.endsWith("hello"));//false
+
+
+let star="*";
+console.log(star.repeat(10));
+
+let mystr1="hello";
+let mystr2="hai";
+
+let mystr3=mystr1.concat(mystr2);
+console.log(mystr3);
 
 </script>
 
