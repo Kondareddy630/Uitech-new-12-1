@@ -1,0 +1,24 @@
+Js Arrays
+-----------------------
+1.JavaScript arrays are used to store multiple values in a single variable instead of creating multiple variables.
+
+2.JavaScript arrays allow us to store both same and different types of values.
+
+3.The values stored inside an array are called elements.
+
+4.Each element is accessed using an index number.
+
+5.The index number always starts from 0.
+
+
+You create the Arrays mainly two ways
+1.array literals(most imp)
+2. new Array()
+
+1. Array Literals
+We can create an array by using square brackets [].
+
+2. Using new Array()
+We can also create an array by using the new Array() constructor.
+
+
