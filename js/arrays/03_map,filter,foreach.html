@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+    
+
+<script>
+
+// map(), forEach(),filter(),find()
+
+let numbers=[10,20,30,40,50,60];
+console.log(numbers);
+
+//map
+numbers.map(function(ele,index){
+    console.log(ele,index);
+});
+
+let square=numbers.map(function(ele){
+    return ele*ele;
+});
+
+console.log(square);
+console.log(numbers);
+
+//forEach
+numbers.forEach(function(ele,index){
+    console.log(ele,index);
+});
+
+let square1=numbers.forEach(function(ele,index){
+    return ele*ele;
+});
+console.log(square1);
+
+
+
+let mynumbers=[1,113,4,5,6,7,8,9];
+console.log(mynumbers);
+
+//wap read only even numbers
+
+let even=mynumbers.filter(function(num){
+    
+ return  num%2==0;//false true 
+
+});
+
+console.log(even);
+
+// wap print above 5 numbers
+
+let above5=mynumbers.filter(function(num){
+    return num>5;
+});
+console.log(above5);
+
+// find()
+
+// wap find first even number
+
+let firsteven=mynumbers.find(function(num){
+    return num%2==0;
+});
+
+console.log(firsteven);
+
+
+
+//findIndex()
+let evenindex=mynumbers.findIndex(function(num){
+    return num%2==0;
+});
+
+console.log(evenindex);
+
+
+let colors=["red","blue","green","red"];
+console.log(colors);
+
+let ele1=colors.find(function(color){
+ return color="red";
+})
+console.log(ele1);
+
+//findLast()
+
+let ele2=colors.findLast(function(color){
+ return color="red";
+})
+console.log(ele2);
+
+
+let ele3=colors.findLastIndex(function(color){
+ return color="red";
+})
+console.log(ele3);
+
+
+
+//some(),every()
+
+let mynumbers1=[10,20,30,40,60];
+console.log(mynumbers1);
+
+//find is there any one even element
+
+let result1=mynumbers1.some(function(num){
+   return  num%2==0;
+
+});
+
+console.log(result1);
+
+let result2=mynumbers1.every(function(num){
+   return  num%2==0;
+
+});
+
+console.log(result2);
+
+</script>
+
+</body>
+</html>

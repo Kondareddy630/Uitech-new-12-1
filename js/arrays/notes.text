@@ -22,3 +22,19 @@ We can create an array by using square brackets [].
 We can also create an array by using the new Array() constructor.
 
 
+Note:
+---------
+Using index number you can access array elements.
+but index number supports only positive number.
+
+at()
+----------
+at methods used to you can read the array elements based
+on index number.
+it supports positive and negative numbers.
+
+How read the array elements--
+-----------------------------------
+you want read the array elelements using index number it is a complex.
+hence js provide numeber loops and iterations
+
