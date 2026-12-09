@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+</head>
+<body>
+
+
+<script>
+//ref copy
+
+let num1=[10,20,30];
+let num2=num1;
+console.log(num1);
+console.log(num2);
+
+console.log(num1===num2);
+
+num2.push(40);
+console.log(num2);
+console.log(num1);
+
+//shallow copy
+
+
+let colors=["red","blue","green",["hai","hello"]];
+console.log(colors);
+
+let newcolors=[...colors];
+console.log(newcolors);
+
+newcolors.push("white");
+console.log(colors);
+console.log(newcolors);
+
+colors.unshift("black");
+
+console.log(colors);
+console.log(newcolors);
+
+newcolors[3][2]="bye!!";
+
+console.log(colors);
+console.log(newcolors);
+//deep copy
+
+let mycolors=structuredClone(colors);
+console.log(mycolors);
+
+</script>
+    
+</body>
+</html>
