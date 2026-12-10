@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+</head>
+<body>
+
+
+<script>
+
+
+let student={
+
+    sid:101,
+    name:"raju",
+    course:"java",
+    fees:5000,
+    city:"hyd"
+
+
+};
+
+console.log(student);
+
+// notations=> dot(.), brackets([])
+
+console.log(student.sid);
+console.log(student.name);
+console.log(student.course);
+console.log(student["fees"]);
+console.log(student["city"]);
+
+// new add property
+
+student.phone=11223344;
+console.log(student);
+
+//update the property value
+
+student.name="Raju Kumar";
+console.log(student);
+
+//delete propery
+
+delete student.phone;
+console.log(student);
+
+//verify the property
+
+// in
+
+
+console.log("name" in student);
+console.log("phone" in student);
+
+
+// nested objects
+
+
+let emp={
+    empno:101,
+    name:"raju",
+    job:"manager",
+    salary:50000,
+
+     address:{
+
+        city:"hyd",
+        state:"ts",
+        
+     },
+
+     account:{
+
+        saving:{
+            accno:112233,
+            balance:1000
+        },
+
+        current:{
+            accno:778899,
+            balance:9000
+        }
+
+     }
+
+}
+
+console.log(emp);
+console.log(emp.address);
+console.log(emp.account.saving);
+
+
+console.log(emp.empno);
+console.log(emp.name);
+console.log(emp.job);
+console.log(emp.address.state);
+console.log(emp.account.current.accno);
+console.log(emp.account.current.balance);
+
+//object destru
+
+let{empno,name,job,salary}=emp;
+console.log(empno,name,job,salary);
+
+let{city,state}=emp.address;
+console.log(city,state);
+
+
+let{accno,balance}=emp.account.saving;
+console.log(accno,balance);
+
+let{accno:acno,balance:bal}=emp.account.current;
+console.log(acno,bal);
+
+// methods
+
+let mystudent={
+
+    id:101,
+    name:"sahasra",
+    eng:100,
+    te:98,
+    sc:96,
+    mat:10,
+
+    total:function(){
+        return this.eng+this.te+this.sc+this.mat;
+    },
+
+    result()
+    {
+        return (this.eng>=35 && this.te>=35 && this.sc>=35 && this.mat>=35)?"Pass":"Fail";
+    }
+
+
+
+}
+
+console.log(mystudent);
+console.log(mystudent.total());
+console.log(mystudent.result());
+
+
+
+</script>
+    
+</body>
+</html>
