@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+</head>
+<body>
+
+
+<script>
+// array
+
+
+
+let students=[
+{sid:101,name:"sai",course:"java",fees:8000},
+{sid:102,name:"pooja",course:"python",fees:3000},
+{sid:103,name:"kaveri",course:"ui",fees:7000},
+{sid:104,name:"ravi",course:"java",fees:6000},
+{sid:105,name:"hello",course:"python",fees:2000},
+{sid:106,name:"sahasra",course:"ui",fees:9000}
+];
+
+console.log(students);
+
+let afterremove=students.filter((s)=>{
+    return s.course!=="ui";
+});
+
+console.log(afterremove);
+
+// wap print all students id,name,course...
+
+
+students.map(function(s){
+    console.log(s.sid,s.name,s.course,s.fees);
+
+});
+
+// wap print only java students
+
+
+let java=students.filter(function(s){
+    return s.course==="java";
+});
+
+console.log(java);
+
+
+// find first ui student
+
+let found=students.find(function(s){
+    return s.course=="ui"
+});
+console.log(found);
+
+// sum the total fees
+
+
+// reduce()
+
+let numbers=[10,30,40];
+let total=numbers.reduce((total,value)=>total+value,0);
+console.log(total);
+
+let totalFees=students.reduce((totalFees,s)=>totalFees+s.fees,0);
+console.log(totalFees);
+
+// delete ui students
+
+
+
+
+
+</script>
+    
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+</head>
+<body>
+
+
+<script>
+
+
+// let product={
+    
+//     id:101,
+//     name:"samsung",
+//     price:8000,
+//     address:null,
+    
+//     rating:{
+//         rate:"5.0",
+//          count:null
+
+//     },
+
+//     address:{
+//         city:"hyd",
+       
+//     },
+
+//     print(){
+//         console.log(product.id,product.name);
+//     }
+ 
+
+// }
+
+// console.log(product);
+// console.log(product.id);
+// console.log(product.name);
+// console.log(product.price);
+// console.log(product.rating?.rate);
+// console.log(product.address?.city);//undefined
+// console.log(product.rating?.count);//null
+// // product.print?.();
+
+// console.log(product.print?.());
+
+/*
+let student={
+    sid:101,
+    name:"sai",
+    course:"java",
+    fname:null,
+}
+
+console.log(student.sid);
+console.log(student.name);
+console.log(student.course);
+console.log(student.address?.phone??"Please enter city");
+console.log(student?.fname??"Enter fname");
+
+
+
+console.log(undefined??"Enter Your phone");
+console.log(null??0);//0
+console.log(80??100);//80
+console.log(10??400);//40
+*/
+
+
+let student={
+    id:101,
+    name:"sai",
+    course:"java",
+    fees:5000
+}
+
+console.log(student);
+
+
+let updatstudent={
+     ...student,
+    city:"hyd",
+    state:"ts",
+    fees:9000
+}
+
+console.log(updatstudent);
+
+
+
+</script>
+    
+</body>
+</html>

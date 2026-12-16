@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+</head>
+<body>
+
+
+<script>
+
+
+// reference copy
+
+
+let student={
+    sid:101,
+    name:"sai",
+    course:"java",
+    fees:5000
+};
+
+console.log(student);
+let mystudent=student;
+console.log(mystudent);
+
+mystudent.fees=9000;
+console.log(student);
+console.log(mystudent);
+
+student.city="hyd";
+console.log(mystudent);
+
+// shallow copy
+
+let emp={
+    empno:101,
+    name:"sai",
+    address:{
+        city:"hyd"
+    }
+}
+console.log(emp);
+
+let employee={...emp};
+
+console.log(employee);
+console.log(emp==employee);
+
+emp.name="sai kumar";
+console.log(employee);
+
+emp.address.city="delhi";
+console.log(employee);
+
+//deep copy
+let myemp=structuredClone(emp);
+console.log(myemp);
+
+
+
+</script>
+    
+</body>
+</html>
